@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sahulat - Find Providers</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Existing Landing Page CSS -->
+    <link rel="stylesheet" href="provide.css">
+
+    <!-- Provider Listing CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <div class="circle green"></div>
+                    <div class="circle blue"></div>
+                </div>
+
+                <h2>Sahulat</h2>
+            </a>
+
+            <nav class="navigation">
+                <a href="index.html">Home</a>
+                <a href="#providers">Services</a>
+                <a href="#">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#providers" class="nav-btn">Get Started</a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="provider-hero">
+
+            <div class="container">
+
+                <p class="provider-tag">SAHULAT HOME SERVICES</p>
+
+                <h1>Find Trusted Providers</h1>
+
+                <p class="provider-intro">
+                    Discover reliable professionals for your everyday
+                    needs. Choose the right service provider for you.
+                </p>
+
+                <!-- Search -->
+                <div class="provider-search">
+
+                    <input type="search"
+                        placeholder="Search providers or services...">
+
+                    <button type="button">Search</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Provider Listing -->
+        <section class="provider-section" id="providers">
+
+            <div class="container">
+
+                <div class="listing-heading">
+
+                    <div>
+                        <p class="section-tag">OUR PROFESSIONALS</p>
+                        <h2>Available Providers</h2>
+                        <p class="listing-description">
+                            Browse and choose a trusted service provider.
+                        </p>
+                    </div>
+
+                    <p class="results-text">Showing providers</p>
+
+                </div>
+
+
+                <!-- Filters -->
+                <div class="filter-box">
+
+                    <div class="filter-heading">
+                        <h3>Filter Providers</h3>
+                        <p>Find the right professional for your needs</p>
+                    </div>
+
+                    <div class="filter-controls">
+
+                        <div class="filter-group">
+                            <label for="category">Category</label>
+
+                            <select id="category">
+                                <option value="">All Categories</option>
+                                <option>Plumber</option>
+                                <option>Electrician</option>
+                                <option>Cleaning</option>
+                                <option>AC Repair</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="area">Area</label>
+
+                            <select id="area">
+                                <option value="">All Areas</option>
+                                <option>Gulshan</option>
+                                <option>Johar</option>
+                                <option>North Nazimabad</option>
+                                <option>Clifton</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Provider Cards -->
+                <div class="provider-grid">
+
+                    <!-- Provider 1 -->
+                    <div class="provider-card">
+
+                        <div class="provider-top">
+
+                            <div class="provider-avatar avatar-green">
+                                AK
+                            </div>
+
+                            <div class="verified-badge">
+                                ✓ Verified
+                            </div>
+
+                        </div>
+
+                        <div class="provider-info">
+
+                            <h3>Ahmed Khan</h3>
+
+                            <p class="provider-service">Plumbing Specialist</p>
+
+                            <div class="provider-rating">
+                                <strong>★ 4.9</strong>
+                                <p>(120 reviews)</p>
+                            </div>
+
+                            <div class="provider-detail">
+                                <p><strong>Areas:</strong> Gulshan, Johar</p>
+                                <p><strong>Experience:</strong> 5 Years</p>
+                            </div>
+
+                        </div>
+
+                        <div class="provider-card-footer">
+
+                            <p class="provider-price">Starting from <strong>Rs. 1,500</strong></p>
+
+                            <a href="#" class="view-profile">View Profile →</a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Provider 2 -->
+                    <div class="provider-card">
+
+                        <div class="provider-top">
+
+                            <div class="provider-avatar avatar-blue">
+                                US
+                            </div>
+
+                            <div class="verified-badge">
+                                ✓ Verified
+                            </div>
+
+                        </div>
+
+                        <div class="provider-info">
+
+                            <h3>Usman Siddiqui</h3>
+
+                            <p class="provider-service">Electrician</p>
+
+                            <div class="provider-rating">
+                                <strong>★ 4.8</strong>
+                                <p>(95 reviews)</p>
+                            </div>
+
+                            <div class="provider-detail">
+                                <p><strong>Areas:</strong> Clifton, DHA</p>
+                                <p><strong>Experience:</strong> 7 Years</p>
+                            </div>
+
+                        </div>
+
+                        <div class="provider-card-footer">
+
+                            <p class="provider-price">Starting from <strong>Rs. 2,000</strong></p>
+
+                            <a href="#" class="view-profile">View Profile →</a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Provider 3 -->
+                    <div class="provider-card">
+
+                        <div class="provider-top">
+
+                            <div class="provider-avatar avatar-orange">
+                                SA
+                            </div>
+
+                            <div class="verified-badge">
+                                ✓ Verified
+                            </div>
+
+                        </div>
+
+                        <div class="provider-info">
+
+                            <h3>Sara Ali</h3>
+
+                            <p class="provider-service">Home Cleaning</p>
+
+                            <div class="provider-rating">
+                                <strong>★ 4.7</strong>
+                                <p>(86 reviews)</p>
+                            </div>
+
+                            <div class="provider-detail">
+                                <p><strong>Areas:</strong> Gulshan, Clifton</p>
+                                <p><strong>Experience:</strong> 4 Years</p>
+                            </div>
+
+                        </div>
+
+                        <div class="provider-card-footer">
+
+                            <p class="provider-price">Starting from <strong>Rs. 1,800</strong></p>
+
+                            <a href="#" class="view-profile">View Profile →</a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Provider 4 -->
+                    <div class="provider-card">
+
+                        <div class="provider-top">
+
+                            <div class="provider-avatar avatar-purple">
+                                BM
+                            </div>
+
+                            <div class="verified-badge">
+                                ✓ Verified
+                            </div>
+
+                        </div>
+
+                        <div class="provider-info">
+
+                            <h3>Bilal Mahmood</h3>
+
+                            <p class="provider-service">AC Repair Specialist</p>
+
+                            <div class="provider-rating">
+                                <strong>★ 4.9</strong>
+                                <p>(110 reviews)</p>
+                            </div>
+
+                            <div class="provider-detail">
+                                <p><strong>Areas:</strong> Johar, DHA</p>
+                                <p><strong>Experience:</strong> 6 Years</p>
+                            </div>
+
+                        </div>
+
+                        <div class="provider-card-footer">
+
+                            <p class="provider-price">Starting from <strong>Rs. 2,500</strong></p>
+
+                            <a href="#" class="view-profile">View Profile →</a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Provider 5 -->
+                    <div class="provider-card">
+
+                        <div class="provider-top">
+
+                            <div class="provider-avatar avatar-blue">
+                                HR
+                            </div>
+
+                            <div class="verified-badge">
+                                ✓ Verified
+                            </div>
+
+                        </div>
+
+                        <div class="provider-info">
+
+                            <h3>Hassan Raza</h3>
+
+                            <p class="provider-service">Plumbing Specialist</p>
+
+                            <div class="provider-rating">
+                                <strong>★ 4.6</strong>
+                                <p>(72 reviews)</p>
+                            </div>
+
+                            <div class="provider-detail">
+                                <p><strong>Areas:</strong> North Nazimabad</p>
+                                <p><strong>Experience:</strong> 3 Years</p>
+                            </div>
+
+                        </div>
+
+                        <div class="provider-card-footer">
+
+                            <p class="provider-price">Starting from <strong>Rs. 1,200</strong></p>
+
+                            <a href="#" class="view-profile">View Profile →</a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Provider 6 -->
+                    <div class="provider-card">
+
+                        <div class="provider-top">
+
+                            <div class="provider-avatar avatar-green">
+                                FA
+                            </div>
+
+                            <div class="verified-badge">
+                                ✓ Verified
+                            </div>
+
+                        </div>
+
+                        <div class="provider-info">
+
+                            <h3>Fatima Ahmed</h3>
+
+                            <p class="provider-service">Home Cleaning</p>
+
+                            <div class="provider-rating">
+                                <strong>★ 4.8</strong>
+                                <p>(105 reviews)</p>
+                            </div>
+
+                            <div class="provider-detail">
+                                <p><strong>Areas:</strong> Gulshan, Johar</p>
+                                <p><strong>Experience:</strong> 5 Years</p>
+                            </div>
+
+                        </div>
+
+                        <div class="provider-card-footer">
+
+                            <p class="provider-price">Starting from <strong>Rs. 1,600</strong></p>
+
+                            <a href="#" class="view-profile">View Profile →</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+
+        <div class="container footer-content">
+
+            <div class="footer-logo">
+                <h2>Sahulat</h2>
+                <p>One app for everyday services.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="#providers">Providers</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="container copyright">
+            <p>© 2026 Sahulat. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
